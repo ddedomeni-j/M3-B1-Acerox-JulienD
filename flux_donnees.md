@@ -70,4 +70,4 @@ flowchart LR
 
 ---
 
-*Schéma produit par <JulienD>, <30/06/2026>, dans le cadre du brief M3-B1 ATOS.*
+*Schéma produit par JulienD, 30/06/2026, dans le cadre du brief M3-B1 ATOS.*
